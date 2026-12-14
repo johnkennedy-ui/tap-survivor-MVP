@@ -125,9 +125,9 @@
   },
   "devDependencies": {
     "@capacitor/cli": "^8.4.0",
-    "@types/node": "^26.0.0",
-    "playwright": "1.61.1",
-    "prettier": "^3.8.4",
+    "@types/node": "^26.6.11",
+    "playwright": "1.65.2",
+    "prettier": "^3.10.2",
     "typescript": "^6.0.3"
   }
 }
